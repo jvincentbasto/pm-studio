@@ -3,11 +3,11 @@
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
-    "app:install": "npm install --prefix frontend && npm install --prefix backend",
-    "app:build": "npm run build --prefix frontend && npm run build --prefix backend",
+    "app:install": "npm install --prefix apps/frontend && npm install --prefix apps/backend",
+    "app:build": "npm run build --prefix apps/frontend && npm run build --prefix apps/backend",
     "build": "npm run app:install && npm run app:build",
-    "start": "NODE_ENV=production npm run start --prefix backend",
-    "start-win": "set NODE_ENV=production && npm run start --prefix backend"
+    "start": "NODE_ENV=production npm run start --prefix apps/backend",
+    "start-win": "set NODE_ENV=production && npm run start --prefix apps/backend"
   },
   "keywords": [],
   "author": "",

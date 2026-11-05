@@ -1,0 +1,40 @@
+I'm documenting a techinical/business domain/platform/project.
+here are my core features:
+
+- Core Foundation (Fnd)
+  - User Management, Authentication, Organizations, Authorization, Security
+- Standard Utilities (Utils)
+  - Configuration, File Management, Notifications, Taxonomies, Billing
+- Operational Tracking (Ops)
+  - Audit, Logging, Search, Engagement
+- Optional Extensions (Ext)
+  - Scheduling, Integrations, Localization, Monitoring, Data-Governance
+
+Now in my current doc:
+
+- Help me identify what are the (sections, versions, tables, columns, etc), to make this a guided doc of incremental ERDs from basic to enterprise level.
+  - Do not just name/based the sections/features with basic, medium, advance, enterprise.
+    - it should be based on foundational, specific, or unique features of a domain
+  - core features are referenced using flowchart TD subgraphs (foreach version, if applicable)
+- each section are formatted like this (exclude the comments):
+  - mermaid diagrams should be indents of 2
+
+```md
+## Section: [Section_Name]
+
+<!-- always start at v1 per setion -->
+### `[Feature_Name] [Version]`
+
+<!-- related sql table (format: erDiagram) -->
+```mermaid
+
+```
+
+<!-- if any: unrelated/referenced sql table (format: flowchart TD subgraph) -->
+```mermaid
+%% FK (related) -> PK (unrelated/cross-domain)
+```
+
+```
+
+now, wait for the docs. docs are in multiple parts, wait for "final part" before proceeding with generating results
